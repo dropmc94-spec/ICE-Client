@@ -1,2 +1,17 @@
-# ICE-Client
-ICE Client — Minecraft launcher (Fabric, 1.21.2–1.21.11)
+# ❄️ ICE Client
+
+Minecraft: Java Edition launcher and Fabric client for versions **1.21.2 to 1.21.11**. A client for **1.8.9 Bed Wars** is coming soon.
+
+## 💬 Join our Discord
+
+**[Join the ICE Client server](https://discord.gg/UjmqXGESpC)** to get your free activation key, see sneak peeks first, share your ideas and join giveaways.
+
+## ⬇️ Download
+
+**[Latest version for Windows](https://github.com/dropmc94-spec/ICE-Client/releases/latest)** (no Java needed)
+
+**Website:** https://ice-client.github.io/
+
+**Twitch:** https://www.twitch.tv/ice_client
+
+*Not affiliated with Mojang or Microsoft.*
