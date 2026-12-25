@@ -1,6 +1,6 @@
 # ❄️ ICE Client
 
-Minecraft: Java Edition launcher and Fabric client for versions **1.21.2 to 1.21.11**. A client for **1.8.9 Bed Wars** is coming soon.
+Minecraft: Java Edition launcher and Fabric client for versions **1.21.2 to 1.21.11**. It also includes a client for **1.8.9 Bed Wars**.
 
 ## 💬 Join our Discord
 
